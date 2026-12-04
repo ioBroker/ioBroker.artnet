@@ -24,7 +24,7 @@
     "IoT"
   ],
   "dependencies": {
-    "artnet": "^1.4.0",
+    "artnet": "^2.0.0",
     "@iobroker/adapter-core": "^2.2.1"
   },
   "devDependencies": {
